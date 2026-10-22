@@ -1,0 +1,46 @@
+Compilation: PASS
+
+PASS: IllegalPlayException stores its message
+PASS: getTopCard on an empty stack throws
+PASS: removeTopCard on an empty stack throws
+PASS: empty stack cannot be played from
+PASS: null card throws NullPointerException
+PASS: null source stack throws NullPointerException
+PASS: playing from an empty stack throws
+PASS: base stack accepts a card
+PASS: base stack allows a card to be removed
+PASS: base stack has correct contents
+PASS: empty cell accepts a card
+PASS: full cell rejects another card
+PASS: cell rejects null
+PASS: foundation starts with an Ace
+PASS: foundation accepts an Ace
+PASS: foundation checks suit before rank
+PASS: foundation checks increasing rank
+PASS: foundation accepts next card
+PASS: foundation cannot be played from
+PASS: foundation rejects null
+PASS: empty cascade accepts a card
+PASS: cascade accepts alternating color and lower rank
+PASS: cascade checks color before rank
+PASS: cascade checks decreasing rank
+PASS: cascade rejects null
+PASS: legal move between cascades
+PASS: illegal move keeps both stacks unchanged
+PASS: deck cannot be played from
+PASS: deck cannot be played to
+PASS: deck rejects null
+PASS: deal contains 52 cards
+PASS: seed 2 has Ah on cascade 10
+PASS: stack 0 is out of range
+PASS: stack 17 is out of range
+PASS: source and destination must differ
+PASS: empty cell cannot be a source
+PASS: seed 2 move 10 to 5 succeeds
+PASS: foundation cannot be a source
+PASS: game board includes all sections
+RESULT: 39 passed, 0 failed
+
+PASS: invalid first number, range error, repeated stack, and recovery
+PASS: invalid second number skips the rest of its line; next move succeeds
+PASS: seed 2 sample transcript (16 inputs): messages and final board match

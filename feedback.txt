@@ -1,0 +1,134 @@
+Testing initiated. Thu Oct 22 06:27:42 PM EDT 2026
+NOTE: Written questions will be evaluated manually.
+Card.java submitted.
+CardStack.java submitted.
+Cascade.java submitted.
+Cell.java submitted.
+Deck.java submitted.
+Foundation.java submitted.
+Freecell.java submitted.
+FreecellGame.java submitted.
+IllegalPlayException.java submitted.
+Compilation of all java files succeeded.
+Testing Card:
+JUnit version 4.13.2
+....
+Time: 0.011
+
+OK (4 tests)
+
+Testing CardStack:
+JUnit version 4.13.2
+..........
+Time: 0.011
+
+OK (10 tests)
+
+Testing Cascade:
+JUnit version 4.13.2
+.
+Time: 0.021
+
+OK (1 test)
+
+Testing Cell:
+JUnit version 4.13.2
+.
+Time: 0.01
+
+OK (1 test)
+
+Testing Deck:
+JUnit version 4.13.2
+...
+Time: 0.011
+
+OK (3 tests)
+
+Testing Foundation:
+JUnit version 4.13.2
+..
+Time: 0.02
+
+OK (2 tests)
+
+Testing FreecellGame:
+JUnit version 4.13.2
+...........
+Time: 0.043
+
+OK (11 tests)
+
+Testing IllegalPlayException:
+JUnit version 4.13.2
+..Testing with seed 2.
+Cells:
+ 1: 
+ 2: 
+ 3: 
+ 4: 
+Foundations:
+ 5: 
+ 6: 
+ 7: 
+ 8: 
+Cascades:
+ 9: 6S, 3d, 8C, 6h, 10h, Kd, Jh
+10: KC, Kh, AS, QS, 8d, 2h, Ah
+11: 2S, 9C, 7h, 3C, Qd, 8S, 2d
+12: QC, 3h, 4h, JC, 5d, 5S, 7S
+13: 9d, 9h, Qh, KS, 7d, 2C
+14: 3S, AC, Ad, JS, 4d, Jd
+15: 7C, 4S, 8h, 9S, 5h, 5C
+16: 10C, 6C, 10S, 4C, 10d, 6d
+
+play(10, 5) was made successfully.
+Cells:
+ 1: 
+ 2: 
+ 3: 
+ 4: 
+Foundations:
+ 5: Ah
+ 6: 
+ 7: 
+ 8: 
+Cascades:
+ 9: 6S, 3d, 8C, 6h, 10h, Kd, Jh
+10: KC, Kh, AS, QS, 8d, 2h
+11: 2S, 9C, 7h, 3C, Qd, 8S, 2d
+12: QC, 3h, 4h, JC, 5d, 5S, 7S
+13: 9d, 9h, Qh, KS, 7d, 2C
+14: 3S, AC, Ad, JS, 4d, Jd
+15: 7C, 4S, 8h, 9S, 5h, 5C
+16: 10C, 6C, 10S, 4C, 10d, 6d
+
+play(10, 5) was made successfully.
+Cells:
+ 1: 
+ 2: 
+ 3: 
+ 4: 
+Foundations:
+ 5: Ah, 2h
+ 6: 
+ 7: 
+ 8: 
+Cascades:
+ 9: 6S, 3d, 8C, 6h, 10h, Kd, Jh
+10: KC, Kh, AS, QS, 8d
+11: 2S, 9C, 7h, 3C, Qd, 8S, 2d
+12: QC, 3h, 4h, JC, 5d, 5S, 7S
+13: 9d, 9h, Qh, KS, 7d, 2C
+14: 3S, AC, Ad, JS, 4d, Jd
+15: 7C, 4S, 8h, 9S, 5h, 5C
+16: 10C, 6C, 10S, 4C, 10d, 6d
+
+play(9, 1) was made successfully.
+All IllegalPlayException tests passed.
+
+Time: 0.014
+
+OK (2 tests)
+
+Testing completed. Thu Oct 22 06:27:45 PM EDT 2026
